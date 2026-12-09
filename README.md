@@ -15,7 +15,7 @@
 ---
 ### Problems Encountered
 #### Adding the images was a bit challenging. The links to them weren’t a png or jpeg, so I had to rework the code to let me use files from my computer instead
-####Creating buttons that would fit all the text for the answer options was a problem at first. I had to look up how to code the buttons to have different properties so they were all the same size and had readable text
-####Creating classes have always been a bit challenging for me, so creating the class used to create the format for the questions took a bit
-####I wanted the questions and answer choices to be randomized for each time the quiz is played, so that took some research to get it to work how I wanted
+Creating buttons that would fit all the text for the answer options was a problem at first. I had to look up how to code the buttons to have different properties so they were all the same size and had readable text
+Creating classes have always been a bit challenging for me, so creating the class used to create the format for the questions took a bit
+I wanted the questions and answer choices to be randomized for each time the quiz is played, so that took some research to get it to work how I wanted
 ---
