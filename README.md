@@ -12,6 +12,7 @@
 ### UML Class Diagram
 #### There is a question class that includes the image file, correct answer, and an array for the multiple choice options. Each question added has their own unique image file, correct answer, and multiple choice options.
 <img width="653" height="302" alt="image" src="https://github.com/user-attachments/assets/3e0864db-f9f9-4583-bd51-690e6cbc2c87" />
+
 ---
 ### Problems Encountered
 #### - Adding the images was a bit challenging. The links to them weren’t a png or jpeg, so I had to rework the code to let me use files from my computer instead
